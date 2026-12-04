@@ -40,14 +40,14 @@ Optical character recognition (OCR) is used to extract denomination-related text
 
 ## Key Findings
 
-- **USD banknotes are highly robust to grayscale conversion** (only 2% accuracy drop: 100% → 98%)
-- **THB banknotes rely more strongly on color information** (7% accuracy drop: 98% → 91%)
-- **Joint USD + THB training does not degrade accuracy** and slightly improves THB performance (97% → 97.5%)
-- **OCR-based multimodal features reduce accuracy** due to noisy and unreliable text extraction (USD: 100% → 96%, THB: 95% → 85%)
-- **Grad-CAM reveals currency-specific attention patterns**:
-  - USD models focus on portrait edges (chin, ear, hair) and structural elements
-  - THB models attend to color-rich regions, numerals, and Thai script
-  - Joint models learn broader feature representations with positive transfer
+- USD banknotes are highly robust to greyscale conversion (only a 2 percentage point accuracy drop: 100% → 98%)
+- THB banknotes rely more strongly on colour information (a 9 percentage point accuracy drop: 98% → 89%)
+- Joint USD + THB training does not degrade accuracy and slightly improves THB performance (97% → 97.5%)
+- OCR-based multimodal features reduce accuracy due to noisy and unreliable text extraction (USD: 100% → 96%, THB: 95% → 85%)
+- Grad-CAM reveals currency-specific attention patterns:
+  - USD models focus on the edges of the portrait (chin, ear, hair) rather than the face, and on structural elements
+  - THB models attend to colour-rich regions, numerals and Thai script
+  - Joint models learn broader feature representations, adding large-font denominations and bold headers for USD. For THB they show some negative interference, highlighting the royal portraits that are identical across denominations, but the overall gain in THB accuracy points to net positive transfer
 
 ---
 
